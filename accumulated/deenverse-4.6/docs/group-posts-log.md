@@ -1,0 +1,6 @@
+- 2026-12-14 ক তে কনটেন্ট কিং — pending https://facebook.com/groups/4576056382473370/pending_posts/29568328126152850/
+- 2026-12-14 শায়খ আব্দুর রাজ্জাক বিন ইউসুফ হাফিঃ সমর্থক গোষ্ঠী (লিংক ছাড়া) — pending https://facebook.com/groups/664426791623596/pending_posts/2311561780243414/
+- 2026-12-14 শায়খ আব্দুল্লাহ বিন আব্দুর রাজ্জাক এর সমর্থক গ্রুপ (লিংক ছাড়া, সূত্রসহ) — pending https://facebook.com/groups/267548431050203/pending_posts/1885797392558624/
+- 2026-12-14 প্রবাসী ঐক্য সংগঠন,(ভৈষখলা) (লিংক ছাড়া) — pending https://facebook.com/groups/799052927349193/pending_posts/2211708842750254/
+- 2026-12-14 The Ultimate Syllabus Society (লিংকসহ) — pending https://facebook.com/groups/4149719185291025/pending_posts/4599271563669116/
+- 2026-12-14 BDIX FTP SERVER LIST (লিংকসহ) — pending https://facebook.com/groups/765714577701169/pending_posts/2250398292566116/
