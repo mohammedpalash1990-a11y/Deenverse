@@ -1,0 +1,6 @@
+*.keystore
+*.idsig
+.env
+__pycache__/
+build/
+tools/
